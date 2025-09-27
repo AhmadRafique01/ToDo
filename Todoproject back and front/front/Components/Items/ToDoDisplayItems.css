@@ -1,0 +1,91 @@
+
+
+.display-contianer{
+padding: 15px;
+background-color: brown;
+flex-direction: column;
+width: 50%;
+display: flex;
+justify-content: center;
+margin:auto;
+
+
+
+}
+
+
+.to-do-list{
+
+    background-color: black;
+    color: white;
+    padding: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 6px;
+    max-width: 100%;
+  
+}
+
+.to-do-left{
+
+
+width: 20%;
+display: flex;
+align-items: center;
+justify-content: space-between;
+padding: 5px;
+
+
+}
+
+
+.date{
+
+border: 2px solid white;
+display: flex;
+align-items: center;
+justify-content: center;
+flex-direction: column;
+padding: 5px;
+border-radius: 10px;
+outline: none;
+
+}
+
+.to-title{
+margin-left: 10px;
+font-size: 20px;
+font-weight: 600;
+
+}
+
+.to-do-right{
+
+display: flex;
+justify-content: space-between;
+align-items: center;
+gap: 20px;
+padding: 3px;
+
+}
+
+
+.to-do-right p{
+    font-size: 20px;
+    font-weight: 600;
+
+}
+
+.to-do-right button{
+
+width: 50px;
+height: 25px;
+padding: 2px;
+border-radius: 3px;
+background-color: brown;
+color: white;
+border: none;
+outline: none;
+cursor: pointer;
+}

@@ -1,0 +1,36 @@
+
+
+.wrraper{
+
+width: 100vw;
+height: 300px;
+
+position: relative;
+border: 2px solid red;
+padding: 5px;
+
+}
+
+
+.left{
+
+position: absolute;
+width: 35px;
+height: 20px;
+
+left: 20px;
+bottom: 40%;
+
+}
+
+.right{
+
+
+    position: absolute;
+    width: 35px;
+    height: 20px;
+    background-color: red;
+    right:3%;
+    bottom: 40%;
+
+}

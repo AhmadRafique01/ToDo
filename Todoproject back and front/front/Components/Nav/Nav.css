@@ -1,0 +1,20 @@
+
+.nav-container{
+
+width: 100vw;
+height: 80px;
+display: flex;
+justify-content: center;
+align-items: center;
+box-shadow:0 7xp 10px rgba(0, 0, 0, 0.5);
+background-color: rgb(138, 1, 1);
+
+
+}
+
+
+.nav-child h1{
+
+color: white;
+
+}
